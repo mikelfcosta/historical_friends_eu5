@@ -1,0 +1,18 @@
+diplomacy_manager = {
+	# Portugal and Castille were historical allies for centuries until the Iberian Union in 1580
+	opinion = { first = CAS second = POR type = opinion_historical_ally }
+	opinion = { first = POR second = CAS type = opinion_historical_ally }
+	scripted_mutual = { first = CAS second = POR type = alliance }
+
+	# Aragon and Castille were historical friends before their union in 1479
+	opinion = { first = CAS second = ARA type = opinion_historical_friend }
+	opinion = { first = ARA second = CAS type = opinion_historical_friend }
+
+	# France and Aragon were historical allies during the Italian Wars
+	opinion = { first = FRA second = ARA type = opinion_historical_friend }
+	opinion = { first = ARA second = FRA type = opinion_historical_friend }
+
+	# Portugal and Aragon were historical friends during the Reconquista
+	opinion = { first = POR second = ARA type = opinion_historical_friend }
+	opinion = { first = ARA second = POR type = opinion_historical_friend }
+}

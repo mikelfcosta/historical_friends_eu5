@@ -1,0 +1,10 @@
+﻿{
+	"name":	"Historical Friends",
+	"id":	"historical_friends",
+	"version":	"1.0.0",
+	"supported_game_version":	"1.0.x",
+	"short_description":	"Adds historical friends and allies to the game. Helpful so Castille don't goble Portugal right away.",
+	"tags":	["Balance"],
+	"relationships":	[],
+	"game_custom_data":	{}
+}
